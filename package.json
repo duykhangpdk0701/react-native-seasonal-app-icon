@@ -165,5 +165,13 @@
       "release-it"
     ],
     "version": "0.57.2"
+  },
+  "dependencies": {
+    "@expo/config-plugins": "^55.0.6"
+  },
+  "expo": {
+    "plugins": [
+      "./plugin/withSeasonalAppIcon"
+    ]
   }
 }
